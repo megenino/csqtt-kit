@@ -1,4 +1,4 @@
-# CSQTT KIT
+# TSPU.NET
 
 Семейный VPN на основе открытого проекта [CSQTT](https://github.com/amurcanov/csqtt): приложение для Android,
 программа для Windows, несколько серверов и Telegram-бот, через который участники получают доступ, а администратор
@@ -11,7 +11,7 @@
 
 ## Зачем
 
-CSQTT — это клиент и сервер: человек сам ставит сервер и сам подключается. CSQTT KIT превращает его в систему для
+CSQTT — это клиент и сервер: человек сам ставит сервер и сам подключается. TSPU.NET превращает его в систему для
 семьи: несколько человек, несколько серверов, а участникам не нужно ничего знать о серверах, портах и паролях — всё
 делается через бота и одну ссылку-приглашение.
 
@@ -67,7 +67,7 @@ CSQTT — это клиент и сервер: человек сам стави�
 
 ## Происхождение
 
-CSQTT KIT основан на [`danusha2345/csqtt-android`](https://github.com/danusha2345/csqtt-android) — поддерживаемой
+TSPU.NET основан на [`danusha2345/csqtt-android`](https://github.com/danusha2345/csqtt-android) — поддерживаемой
 версии проекта [`amurcanov/csqtt`](https://github.com/amurcanov/csqtt). CSQTT распространяется на условиях
 [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/) — только
 некоммерческое использование.
